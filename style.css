@@ -1,0 +1,224 @@
+body {
+    font-family: 'Space Mono', monospace;
+}
+
+:root {
+    --light-black: #253528;
+    --main-color: #ECFD66;
+    --stats-bg: #A5C3D3;
+    --stats-text: #334A4D;
+}
+
+.wrapper {
+    max-width: 85%;
+    margin: 0 auto;
+}
+
+.nav-links li {
+    /* display: block; */
+    /* padding: 0.5rem 1rem; */
+    /* border-radius: 9999px; */
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-links li:hover {
+    color: var(--main-color);
+}
+
+.nav-links li.active {
+    background-color: var(--light-black);
+    color: var(--main-color);
+}
+
+.nav-links li.active a {
+    color: var(--main-color);
+}
+
+.nav-links .nav-sep {
+    width: 0.0625vw;
+    height: 1.302vw;
+    background: #fff;
+    padding: 0;
+    margin: 0;
+}
+
+.mobile-nav__circle {
+    position: fixed;
+    width: 200vmax;
+    height: 200vmax;
+    margin-left: -100vmax;
+    margin-top: -100vmax;
+    left: 0;
+    top: 0;
+    border-radius: 50%;
+    background: var(--light-black);
+    transform: scale(0);
+    transform-origin: center center;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: transform;
+}
+
+.mobile-nav.is-open {
+    pointer-events: auto;
+}
+
+.mobile-nav.is-open .mobile-nav__circle {
+    transform: scale(1);
+}
+
+.mobile-nav__content {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    transition-delay: 0s;
+}
+
+.mobile-nav.is-open .mobile-nav__content {
+    pointer-events: auto;
+    opacity: 1;
+    transition-delay: 0.35s;
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+header {
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease;
+}
+
+header.header-scrolled {
+    background-color: rgba(37, 53, 40, 0.425);
+    backdrop-filter: blur(16px);
+}
+
+.reveal-line {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: bottom;
+}
+
+.reveal-word {
+    display: inline-block;
+    transform: translateY(100%);
+}
+
+.reveal-scroll-wrap {
+    overflow: hidden;
+}
+
+.reveal-group-stack {
+    overflow: hidden;
+}
+
+.hero-title-wrap,
+.hero-subtitle-wrap {
+    overflow: hidden;
+    opacity: 0;
+}
+
+p {
+    font-family: 'Instrument Sans', sans-serif;
+    color: var(--light-black);
+}
+
+.btn span {
+    font-weight: 700;
+}
+
+@keyframes scroll-wobble {
+    0%, 100% {
+        transform: translate(-50%, 0);
+    }
+    50% {
+        transform: translate(-50%, 0.5rem);
+    }
+}
+
+.scroll-indicator {
+    animation: scroll-wobble 1.5s ease-in-out infinite;
+}
+
+@keyframes scroll-left-to-right {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+
+.animate-scroll {
+    animation: scroll-left-to-right 20s linear infinite;
+}
+
+.stats-bar-section {
+    background: #fff;
+}
+
+.stats-bar {
+    display: flex;
+    align-items: stretch;
+    background: var(--stats-bg);
+    border-radius: 1.042vw;
+    padding: 2.083vw 0;
+    width: 100%;
+}
+
+.stats-bar__item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.417vw;
+}
+
+.stats-bar__number {
+    font-weight: 700;
+    color: var(--light-black);
+    line-height: 1;
+    font-family: 'Space Mono', monospace;
+}
+
+.stats-bar__label {
+    font-weight: 400;
+    color: var(--light-black);
+    line-height: 1.2;
+    font-family: 'Instrument Sans', sans-serif;
+}
+
+.stats-bar__sep {
+    width: 0.15vw;
+    background: var(--light-black);
+    margin: 0.521vw 0;
+    flex-shrink: 0;
+}
+
+.work-section-block {
+    position: relative;
+    --work-border-scale: 0;
+}
+
+.work-section-block::before,
+.work-section-block::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #335E5B;
+    transform-origin: left center;
+    transform: scaleX(var(--work-border-scale));
+}
+
+.work-section-block::before {
+    top: 0;
+}
+
+.work-section-block::after {
+    bottom: 0;
+}

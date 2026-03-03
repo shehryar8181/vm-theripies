@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hands</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.css">
+</head>
+
+<body>
+
+    <header class="fixed top-0 left-0 w-full z-50 mx-auto">
+        <div class="wrapper flex items-center justify-between py-4 sm:py-5 lg:py-[1.5vw]">
+            <div class="logo overflow-hidden">
+                <a href="index.html" class="text-md lg:text-[1.8vw] font-bold text-white" data-animate
+                    data-animate-delay="0.5" data-animate-duration="0.5">vm therapies</a>
+            </div>
+
+            <nav class="hidden lg:block bg-white/60 rounded-full overflow-hidden" aria-label="Main">
+                <ul class="nav-links flex items-center">
+                    <li class="overflow-hidden active px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
+                        <a href="hands.html" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">hands</a>
+                    </li>
+                    <li class="nav-sep" aria-hidden="true"></li>
+                    <li class="overflow-hidden px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
+                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">heart</a>
+                    </li>
+                    <li class="nav-sep" aria-hidden="true"></li>
+                    <li class="overflow-hidden px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
+                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">flow</a>
+                    </li>
+                    <li class="nav-sep" aria-hidden="true"></li>
+                    <li class="overflow-hidden px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
+                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">questions</a>
+                    </li>
+                    <li class="nav-sep" aria-hidden="true"></li>
+                    <li class="overflow-hidden px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
+                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="#" data-animate data-animate-delay="1" data-animate-duration="0.5"
+                    class="btn hidden backdrop-blur-sm sm:flex items-center gap-2 lg:gap-[0.5vw] border-2 p-1 lg:px-[1vw] lg:py-[0.6vw] border-[#253528] rounded-full">
+                    <span class="text-[var(--main-color)] ps-3 lg:ps-[0.5vw] text-md lg:text-[1vw]">book now</span>
+                    <span
+                        class="arrow-icon bg-[#253528] rounded-full lg:h-[1.667vw] lg:w-[1.667vw] h-6 w-6 flex items-center justify-center">
+                        <img src="images/arrow.svg" class="lg:w-[0.833vw] lg:h-[0.833vw] w-3 h-3" alt=""
+                            aria-hidden="true">
+                    </span>
+                </a>
+
+                <button id="nav-toggle" type="button"
+                    class="lg:hidden p-2 rounded-full border-2 border-white/80 text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/50 transition-colors"
+                    aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <svg id="nav-icon-open" class="w-6 h-6 shrink-0" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg id="nav-icon-close" class="w-6 h-6 shrink-0" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24" aria-hidden="true" style="display: none;">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-nav" class="mobile-nav lg:hidden fixed inset-0 z-40 pointer-events-none" aria-hidden="true">
+            <div id="mobile-nav-circle" class="mobile-nav__circle" aria-hidden="true"></div>
+            <div class="mobile-nav__content">
+                <button id="mobile-nav-close" type="button"
+                    class="mobile-nav-close fixed top-4 right-4 z-50 p-2 rounded-full border-2 border-white/80 text-white hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/50 transition-colors"
+                    aria-label="Close menu">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+                <nav class="wrapper pt-6 pb-8" aria-label="Mobile">
+                    <ul class="flex flex-col gap-1">
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">hands</a>
+                        </li>
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">heart</a>
+                        </li>
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">flow</a>
+                        </li>
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">questions</a>
+                        </li>
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">contact</a>
+                        </li>
+                    </ul>
+                    <a href="#"
+                        class="btn mt-6 flex items-center gap-2 w-fit border-2 p-3 border-[var(--main-color)] rounded-full">
+                        <span class="text-[var(--main-color)] font-bold">book now</span>
+                        <span
+                            class="arrow-icon bg-[var(--light-black)] rounded-full h-8 w-8 flex items-center justify-center">
+                            <img src="images/arrow.svg" class="w-4 h-4" alt="" aria-hidden="true">
+                        </span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- ======================= Hero Section ======================= -->
+    <section
+        class="hero-section flex items-center h-screen w-full bg-[url('images/hand-banner.png')] bg-cover bg-top bg-no-repeat">
+    </section>
+
+
+    <!-- ======================= Hands Section ======================= -->
+    <section class="py-20 lg:py-[5vw] relative hands-section">
+        <div class="wrapper mb-10 lg:mb-[8vw] lg:px-[8vw]">
+            <div class="reveal-scroll-wrap">
+                <h1 class="reveal-scroll font-bold text-2xl lg:text-[2.1vw]">hands</h1>
+            </div>
+            <div class="reveal-scroll-wrap">
+                <p class="reveal-scroll text-md lg:text-[1.05vw]">our method</p>
+            </div>
+        </div>
+
+        <img src="images/blobs.png" alt="" class="w-full hands-section__blob-img reveal-opacity">
+
+        <div class="relative wrapper hands-section__blob-wrap">
+            <div class="hands-section__content reveal-scroll-wrap lg:px-[8vw] relative lg:absolute bottom-0 left-0 lg:max-w-[60%]">
+                <h1 class="reveal-scroll text-2xl lg:text-[2.1vw] font-bold mb-4 lg:mb-[1.5vw]">
+                    The techniques may change, but the method doesn’t.
+                </h1>
+                <p class="reveal-scroll text-md lg:text-[1.05vw] font-semibold mb-4 lg:mb-[1.5vw]">
+                    It evolves with your body and its needs.
+                </p>
+
+                <p class="reveal-scroll text-md lg:text-[1.05vw]">
+                    At VM Therapies, every treatment follows the same method — because no two bodies are the same. <br>
+                    We start by listening, understanding your needs and how your body responds, then adapt our hands-on
+                    work accordingly. Whether you’re recovering from training, supporting your body during pregnancy,
+                    managing stress or simply looking to move with more ease, our approach remains consistent:
+                    personalised, evidence-informed and centred on you.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ======================= Our hands Section ======================= -->
+    <section class="bg-white py-[2vw] overflow-hidden">
+        <div class="relative w-full">
+            <div class="flex items-center gap-[9vw] animate-scroll whitespace-nowrap">
+                <div class="flex items-center gap-[5vw]">
+                    <h2
+                        class="text-[var(--light-black)] text-[12vw] leading-none tracking-tighter font-semibold uppercase">
+                        our hands
+                    </h2>
+                    <img src="images/vertical-logo.png" class="h-20 lg:h-[10vw]" alt="">
+                </div>
+
+                <div class="flex items-center gap-[5vw]">
+                    <h2
+                        class="text-[var(--light-black)] text-[12vw] leading-none tracking-tighter font-semibold uppercase">
+                        our hands
+                    </h2>
+                    <img src="images/vertical-logo.png" class="h-20 lg:h-[10vw]" alt="">
+                </div>
+
+                <div class="flex items-center gap-[5vw]">
+                    <h2
+                        class="text-[var(--light-black)] text-[12vw] leading-none tracking-tighter font-semibold uppercase">
+                        our hands
+                    </h2>
+                    <img src="images/vertical-logo.png" class="h-20 lg:h-[10vw]" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ======================= Work Section ======================= -->
+    <section class="py-20 lg:py-[5vw] overflow-hidden">
+        <div class="wrapper mb-10! lg:mb-[5vw]!">
+            <div class="reveal-scroll-wrap">
+                <h1 class="reveal-scroll text-2xl lg:text-[2.1vw] font-bold text-center">Ways we work with a body</h1>
+            </div>
+        </div>
+
+        <!-- Ground Section -->
+        <div class="work-section-block py-10 lg:py-[4vw]">
+            <div class="wrapper grid grid-cols-1 lg:grid-cols-3">
+                <div class="col-span-1">
+                    <h1 class="text-2xl lg:text-[2.1vw] font-bold uppercase">Ground</h1>
+                    <p class="text-lg lg:text-[1.7vw] font-bold">
+                        Strength, mobility & recovery
+                    </p>
+
+                    <div class="flex items-center justify-between gap-4 my-10 lg:mt-[4vw]">
+                        <a href="#" data-animate data-animate-duration="0.5"
+                            class="btn w-fit backdrop-blur-sm flex items-center gap-2 lg:gap-[0.5vw] border-2 p-1 lg:px-[1vw] lg:py-[0.6vw] border-[#253528] rounded-full">
+                            <span class="text-[var(--light-black)] ps-3 lg:ps-[0.5vw] text-md lg:text-[1vw]">book
+                                now</span>
+                            <span
+                                class="arrow-icon bg-[#253528] rounded-full lg:h-[1.667vw] lg:w-[1.667vw] h-6 w-6 flex items-center justify-center">
+                                <img src="images/arrow.svg" class="lg:w-[0.833vw] lg:h-[0.833vw] w-3 h-3" alt=""
+                                    aria-hidden="true">
+                            </span>
+                        </a>
+
+                        <img src="images/bar.svg" alt="" class="">
+                    </div>
+                </div>
+
+                <div class="col-span-2 flex justify-end">
+                    <div class="lg:max-w-[60%]">
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[.2vw] font-bold">Ground yourself. Move with
+                            strength.</p>
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[1.6vw]">
+                            Hands-on movement and strength therapies to restore mobility, address specific complaints,
+                            and enhance performance.
+                        </p>
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[1.2vw]">
+                            <i>Treatments included: Sports massage, mobility work, functional movement therapy, deep
+                                tissue, cupping, TMJ discomforts. </i>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Flow Section -->
+        <div class="work-section-block py-10 lg:py-[4vw]">
+            <div class="wrapper grid grid-cols-1 lg:grid-cols-3">
+                <div class="col-span-1">
+                    <h1 class="text-2xl lg:text-[2.1vw] font-bold uppercase">FLOW</h1>
+                    <p class="text-lg lg:text-[1.7vw] font-bold">
+                        Release & Nervous system reset
+                    </p>
+
+                    <div class="flex items-center justify-between gap-4 my-10 lg:mt-[4vw]">
+                        <a href="#" data-animate data-animate-duration="0.5"
+                            class="btn w-fit backdrop-blur-sm flex items-center gap-2 lg:gap-[0.5vw] border-2 p-1 lg:px-[1vw] lg:py-[0.6vw] border-[#253528] rounded-full">
+                            <span class="text-[var(--light-black)] ps-3 lg:ps-[0.5vw] text-md lg:text-[1vw]">
+                                book now
+                            </span>
+                            <span
+                                class="arrow-icon bg-[#253528] rounded-full lg:h-[1.667vw] lg:w-[1.667vw] h-6 w-6 flex items-center justify-center">
+                                <img src="images/arrow.svg" class="lg:w-[0.833vw] lg:h-[0.833vw] w-3 h-3" alt=""
+                                    aria-hidden="true">
+                            </span>
+                        </a>
+
+                        <img src="images/bar.svg" alt="" class="">
+                    </div>
+                </div>
+
+                <div class="col-span-2 flex justify-end">
+                    <div class="lg:max-w-[60%]">
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[.2vw] font-bold">
+                            Flow, unwind, restore.
+                        </p>
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[1.6vw]">
+                            Restorative treatments to soothe tension, calm the nervous system, and bring your body and
+                            mind back into balance.
+                        </p>
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[1.2vw]">
+                            <i>Treatments included: Relaxation massage, deep tissue, myofascial release.</i>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Nurture Section -->
+        <div class="work-section-block py-10 lg:py-[4vw]">
+            <div class="wrapper grid grid-cols-1 lg:grid-cols-3">
+                <div class="col-span-1">
+                    <h1 class="text-2xl lg:text-[2.1vw] font-bold uppercase">NURTURE</h1>
+                    <p class="text-lg lg:text-[1.7vw] font-bold">
+                        Pregnancy & Reproductive support
+                    </p>
+
+                    <div class="flex items-center justify-between gap-4 my-10 lg:mt-[4vw]">
+                        <a href="#" data-animate data-animate-duration="0.5"
+                            class="btn w-fit backdrop-blur-sm flex items-center gap-2 lg:gap-[0.5vw] border-2 p-1 lg:px-[1vw] lg:py-[0.6vw] border-[#253528] rounded-full">
+                            <span class="text-[var(--light-black)] ps-3 lg:ps-[0.5vw] text-md lg:text-[1vw]">
+                                book now
+                            </span>
+                            <span
+                                class="arrow-icon bg-[#253528] rounded-full lg:h-[1.667vw] lg:w-[1.667vw] h-6 w-6 flex items-center justify-center">
+                                <img src="images/arrow.svg" class="lg:w-[0.833vw] lg:h-[0.833vw] w-3 h-3" alt=""
+                                    aria-hidden="true">
+                            </span>
+                        </a>
+
+                        <img src="images/bar.svg" alt="" class="">
+                    </div>
+                </div>
+
+                <div class="col-span-2 flex justify-end">
+                    <div class="lg:max-w-[60%]">
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[.2vw] font-bold">
+                            Nurture, support, bloom.
+                        </p>
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[1.6vw]">
+                            Gentle, nurturing therapies for pregnancy and postnatal care, helping mothers feel
+                            supported, aligned, and cared for.
+                        </p>
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[1.2vw]">
+                            <i>Treatments included: Prenatal/postnatal massage, acupuncture-Traditional Chinese
+                                Medicine, fertility treatments - Traditional Chinese medicine, gentle bodywork,
+                                nurturing support.</i>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Align Section -->
+        <div class="work-section-block py-10 lg:py-[4vw]">
+            <div class="wrapper grid grid-cols-1 lg:grid-cols-3">
+                <div class="col-span-1">
+                    <h1 class="text-2xl lg:text-[2.1vw] font-bold uppercase">ALIGN</h1>
+                    <p class="text-lg lg:text-[1.7vw] font-bold">
+                        Acupuncture & Traditional chinese medicine
+                    </p>
+
+                    <div class="flex items-center justify-between gap-4 my-10 lg:mt-[4vw]">
+                        <a href="#" data-animate data-animate-duration="0.5"
+                            class="btn w-fit backdrop-blur-sm flex items-center gap-2 lg:gap-[0.5vw] border-2 p-1 lg:px-[1vw] lg:py-[0.6vw] border-[#253528] rounded-full">
+                            <span class="text-[var(--light-black)] ps-3 lg:ps-[0.5vw] text-md lg:text-[1vw]">
+                                book now
+                            </span>
+                            <span
+                                class="arrow-icon bg-[#253528] rounded-full lg:h-[1.667vw] lg:w-[1.667vw] h-6 w-6 flex items-center justify-center">
+                                <img src="images/arrow.svg" class="lg:w-[0.833vw] lg:h-[0.833vw] w-3 h-3" alt=""
+                                    aria-hidden="true">
+                            </span>
+                        </a>
+
+                        <img src="images/bar.svg" alt="" class="">
+                    </div>
+                </div>
+
+                <div class="col-span-2 flex justify-end">
+                    <div class="lg:max-w-[60%]">
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[.2vw] font-bold">
+                            Balance your energy. Ignite your vitality.
+                        </p>
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[1.6vw]">
+                            Energy-based treatments using acupuncture and Traditional Chinese Medicine to restore
+                            vitality, alignment, and holistic balance.
+                        </p>
+                        <p class="text-md lg:text-[1.05vw] mb-4 lg:mb-[1.2vw]">
+                            <i>Treatments included: Acupuncture, cupping, TCM therapies, holistic energy work.</i>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ======================= Questions Section ======================= -->
+    <section>
+        <div class="wrapper flex flex-col lg:flex-row gap-10 items-center justify-between">
+            <div class="lg:max-w-1/3 ">
+                <h1 class="reveal-scroll text-2xl lg:text-[2.1vw] font-bold mb-5 lg:mb-[1vw]">Not sure which service to book?</h1>
+                <p class="reveal-scroll text-md lg:text-[1.4vw] font-bold mb-10 lg:mb-[2.4vw]">Ask your agenda!</p>
+                <p class="reveal-scroll text-md lg:text-[1.05vw]">
+                    Our sessions are available from 30 to 120 minutes.
+                </p>
+                <p class="reveal-scroll text-md lg:text-[1.05vw]">
+                    Whether you need focused work or a more extensive treatment, we’ll adapt the session to make the
+                    most of your chosen duration.
+                </p>
+            </div>
+
+            <div class="relative w-80 h-80 lg:w-[20vw] lg:h-[20vw] lg:me-[10vw] flex items-center justify-center rounded-full bg-[#ebecec] shrink-0">
+                <svg class="absolute inset-0 w-full h-full rotate-[180deg]" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+                    <circle cx="160" cy="160" r="150" stroke="var(--light-black)" stroke-width="14" fill="none"
+                        stroke-linecap="round" stroke-dasharray="320" stroke-dashoffset="0" />
+                </svg>
+
+                <div class="relative flex flex-col items-center gap-5">
+                    <h1 class="text-2xl lg:text-[2.1vw] font-bold tracking-wide text-[var(--light-black)]">30 minutes</h1>
+                    <a href="#" class="btn inline-flex items-center gap-3 px-5 py-2.5 border-2 border-[var(--light-black)] rounded-full bg-[#ebecec] hover:bg-[#e0e1e2] transition-colors">
+                        <span class="text-sm font-bold text-[var(--light-black)]">book now</span>
+                        <span class="flex items-center justify-center w-8 h-8 rounded-full bg-[var(--light-black)] shrink-0">
+                            <img src="images/arrow.svg" class="w-4 h-4" alt="" aria-hidden="true">
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================= Your Reviews Section ======================= -->
+    <section class="py-[3vw]">
+        <div class="wrapper">
+            <div class="flex items-center justify-center gap-[1.5vw] mb-[3vw]">
+                <span class="h-[0.156vw] flex-1 bg-[#335E5B]" data-animate data-animate-duration="1"
+                    data-animate-direction="left"></span>
+                <div class="reveal-scroll-wrap bg-white">
+                    <h1 class="reveal-scroll font-bold text-2xl lg:text-[2.1vw]">your reviews</h1>
+                </div>
+                <span class="h-[0.156vw] flex-1 bg-[#335E5B]" data-animate data-animate-duration="1"
+                    data-animate-direction="right"></span>
+            </div>
+
+            <img src="images/review.png" class="w-full pointer-events-none" alt="" data-animate
+                data-animate-duration="1">
+        </div>
+    </section>
+
+    <!-- ======================= Footer Section ======================= -->
+    <footer class="py-[3vw] bg-[var(--light-black)] text-white">
+        <div class="wrapper flex flex-col lg:flex-row gap-10 lg:gap-[3vw] items-start justify-between">
+            <div>
+                <h1 class="text-[var(--main-color)] font-bold text-2xl lg:text-[2.1vw]">vm therapies</h1>
+                <p class="text-white!">Therapeutic massage & holistic bodywork</p>
+            </div>
+
+            <div class="flex flex-col gap-4">
+                <span>280 Mare street, E81HE, London</span>
+                <span>+44 7511 247909</span>
+                <span>info@vmtherapies.uk</span>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="#"><img src="images/insta.svg" alt=""></a>
+                <a href="#"><img src="images/whatsapp.svg" alt=""></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+        integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
