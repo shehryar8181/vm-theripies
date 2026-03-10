@@ -95,10 +95,6 @@ header.header-scrolled {
     backdrop-filter: blur(16px);
 }
 
-header.header-scrolled .logo-svg-link {
-    color: var(--light-black);
-}
-
 .logo {
     position: relative;
     min-height: 1.5em;
