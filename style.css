@@ -95,6 +95,52 @@ header.header-scrolled {
     backdrop-filter: blur(16px);
 }
 
+header.header-scrolled .logo-svg-link {
+    color: var(--light-black);
+}
+
+.logo {
+    position: relative;
+    min-height: 1.5em;
+}
+
+.logo-text {
+    opacity: 1;
+    transition: opacity 0.35s ease;
+}
+
+.logo-svg-link {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    transition: opacity 0.35s ease, visibility 0s linear 0.35s;
+}
+
+.logo.logo-show-svg .logo-text {
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    /* transition: opacity 0.35s ease, visibility 0s linear 0.35s; */
+}
+
+.logo.logo-show-svg .logo-svg-link {
+    position: relative;
+    top: auto;
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transition: opacity 0.35s ease, visibility 0s linear 0s;
+}
+
 .reveal-line {
     display: inline-block;
     overflow: hidden;
@@ -221,4 +267,21 @@ p {
 
 .work-section-block::after {
     bottom: 0;
+}
+
+@keyframes blob-float {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+    50% {
+        transform: translateY(-0.4vw) scale(1.008);
+    }
+}
+
+.hands-section__blob-img {
+    will-change: transform;
+}
+
+.blob-img-animate.blob-float-active {
+    animation: blob-float 8s ease-in-out infinite;
 }

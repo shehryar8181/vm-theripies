@@ -19,9 +19,18 @@
 
     <header class="fixed top-0 left-0 w-full z-50 mx-auto">
         <div class="wrapper flex items-center justify-between py-4 sm:py-5 lg:py-[1.5vw]">
-            <div class="logo overflow-hidden">
-                <a href="index.html" class="text-md lg:text-[1.8vw] font-bold text-white" data-animate
+            <div class="logo flex items-center max-h-[3vw] min-w-[13.2vw]">
+                <a href="index.html" class="logo-text text-md lg:text-[1.8vw] font-bold text-white" data-animate
                     data-animate-delay="0.5" data-animate-duration="0.5">vm therapies</a>
+                <a href="index.html" class="logo-svg-link h-8 w-8 lg:h-[5vw] lg:w-[5vw]" aria-label="vm therapies">
+                    <svg class="header-logo-svg h-full w-auto" viewBox="0 0 75 119" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path class="logo-path" d="M10.9228 118.091C4.88918 118.091 0 113.178 0 107.12V11.0457C0 4.94448 4.92298 0 10.9976 0H12.666C14.5685 0 15.8699 1.59562 16.8526 3.53316C17.6638 5.13606 18.1757 6.87475 18.4244 8.65467C20.5176 23.5415 21.4593 38.8163 21.4424 58.2717C21.4255 78.3891 21.2347 95.7009 18.9507 111.111C18.9507 111.432 18.0477 115.016 13.7307 117.392C12.8736 117.865 11.9006 118.086 10.9228 118.086V118.091Z" fill="currentColor"/>
+                        <path class="logo-path" d="M35.2787 118.091H33.6803C30.8265 118.091 28.5111 115.767 28.5111 112.899C26.4757 96.7994 25.0802 78.4279 25.1212 58.1796C25.1599 38.6271 26.5313 20.8449 28.5111 5.19183C28.5111 4.84506 28.5449 3.00694 30.0249 1.52045C30.9593 0.581989 32.2534 0 33.6803 0H35.2787C38.1325 0 40.4479 2.32311 40.4479 5.19183C42.039 21.359 43.0675 39.1606 43.0893 58.376C43.1134 78.1103 42.0728 96.3653 40.4479 112.899C40.4479 113.245 39.3783 117.809 35.2787 118.091Z" fill="currentColor"/>
+                        <path class="logo-path" d="M53.0656 105.958C50.8178 105.958 48.9949 104.128 48.9949 101.87C47.8311 88.911 47.0971 74.7517 47.0947 59.5497C47.0923 44.2773 47.8263 30.0574 48.9949 17.0475C48.9949 16.7759 49.0214 15.3257 50.1876 14.1569C50.924 13.4173 51.9429 12.959 53.0656 12.959C55.3134 12.959 57.1363 14.7898 57.1363 17.0475C58.3386 30.067 59.0992 44.3428 59.0919 59.7024C59.0847 74.8754 58.3266 88.9862 57.1363 101.87C57.1363 102.142 56.1705 105.738 53.0656 105.958Z" fill="currentColor"/>
+                        <path class="logo-path" d="M65.6837 91.957C64.9473 91.957 64.3485 90.7251 64.3485 89.2047C63.967 80.4797 63.7256 70.9448 63.7256 60.7066C63.7256 50.4224 63.9646 40.8462 64.3485 32.0873C64.3485 31.903 64.3582 30.9281 64.7396 30.14C64.9811 29.6429 65.3143 29.3325 65.6837 29.3325C66.4201 29.3325 67.0188 30.5644 67.0188 32.0848C67.4124 40.8511 67.6635 50.4636 67.6611 60.8084C67.6587 71.0248 67.41 80.5282 67.0188 89.2023C67.0188 89.3866 66.7025 91.8067 65.6837 91.9546V91.957Z" fill="currentColor"/>
+                        <path class="logo-path" d="M73.6157 76.0781C73.2028 76.0781 72.8696 75.3894 72.8696 74.5407C72.6572 69.6665 72.522 64.3389 72.522 58.6209C72.522 52.8761 72.6572 47.5267 72.8696 42.6331C72.8696 42.5313 72.8745 41.9857 73.0869 41.5467C73.2222 41.2679 73.4081 41.0957 73.6133 41.0957C74.0261 41.0957 74.3593 41.7844 74.3593 42.6331C74.5791 47.5315 74.7191 52.9004 74.7167 58.6791C74.7167 64.3874 74.5766 69.6956 74.3593 74.5407C74.3593 74.6425 74.1831 75.9957 73.6133 76.0781H73.6157Z" fill="currentColor"/>
+                    </svg>
+                </a>
             </div>
 
             <nav class="hidden lg:block bg-white/60 rounded-full overflow-hidden" aria-label="Main">
@@ -131,7 +140,7 @@
 
 
     <!-- ======================= Hands Section ======================= -->
-    <section class="py-20 lg:py-[5vw] relative hands-section">
+    <section class="py-20 lg:py-[5vw] relative hands-section overflow-hidden">
         <div class="wrapper mb-10 lg:mb-[8vw] lg:px-[8vw]">
             <div class="reveal-scroll-wrap">
                 <h1 class="reveal-scroll font-bold text-2xl lg:text-[2.1vw]">hands</h1>
@@ -141,7 +150,7 @@
             </div>
         </div>
 
-        <img src="images/blobs.png" alt="" class="w-full hands-section__blob-img reveal-opacity">
+        <img src="images/blobs.png" alt="" class="w-full hands-section__blob-img blob-img-animate">
 
         <div class="relative wrapper hands-section__blob-wrap">
             <div class="hands-section__content reveal-scroll-wrap lg:px-[8vw] relative lg:absolute bottom-0 left-0 lg:max-w-[60%]">

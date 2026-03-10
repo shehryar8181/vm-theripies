@@ -219,6 +219,30 @@ animateByDataAttributes();
     });
 })();
 
+(function initBlobImgAnimation() {
+    const blobImg = document.querySelector('.blob-img-animate');
+    if (!blobImg) return;
+
+    gsap.set(blobImg, { opacity: 0, y: 200 });
+
+    const tl = gsap.timeline({
+        scrollTrigger: {
+            trigger: blobImg,
+            start: 'top 50%',
+            toggleActions: 'play none none none'
+        }
+    });
+
+    tl.to(blobImg, {
+        opacity: 1,
+        y: 0,
+        duration: 1.15,
+        ease: 'power2.out'
+    }).call(() => {
+        blobImg.classList.add('blob-float-active');
+    });
+})();
+
 // Work section border + column content animation
 (function initWorkSection() {
     const blocks = document.querySelectorAll('.work-section-block');
@@ -266,17 +290,49 @@ animateByDataAttributes();
     });
 })();
 
-// Header background after 100vh scroll
+// Header background after 100vh scroll + logo swap at 20vh
 (function initHeaderScroll() {
     const header = document.querySelector('header');
+    const logoWrap = document.querySelector('.logo');
+    const logoText = document.querySelector('.logo-text');
+    const logoSvgLink = document.querySelector('.logo-svg-link');
+    const logoPaths = logoSvgLink ? logoSvgLink.querySelectorAll('.logo-path') : [];
+
     if (!header) return;
+
+    let logoSwitched = false;
+
+    function animateLogoPaths() {
+        if (!logoPaths.length || logoSwitched) return;
+        gsap.set(logoPaths, { y: 100, opacity: 0 });
+        gsap.to(logoPaths, {
+            y: 0,
+            opacity: 1,
+            duration: 1,
+            stagger: 0.2,
+            ease: 'power2.out'
+        });
+        logoSwitched = true;
+    }
 
     function onScroll() {
         const scrollY = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
+        const vh20 = window.innerHeight * 0.2;
+
         if (scrollY > window.innerHeight) {
             header.classList.add('header-scrolled');
         } else {
             header.classList.remove('header-scrolled');
+        }
+
+        if (logoWrap && logoText && logoSvgLink) {
+            if (scrollY >= vh20) {
+                logoWrap.classList.add('logo-show-svg');
+                animateLogoPaths();
+            } else {
+                logoWrap.classList.remove('logo-show-svg');
+                logoSwitched = false;
+            }
         }
     }
 
