@@ -16,50 +16,86 @@
 </head>
 
 <body>
-
+    
     <header class="fixed top-0 left-0 w-full z-50 mx-auto">
         <div class="wrapper flex items-center justify-between py-4 sm:py-5 lg:py-[1.5vw]">
-            <div class="logo overflow-hidden">
-                <h3 class="text-md lg:text-[1.8vw] font-bold text-white" data-animate data-animate-delay="0.5" data-animate-duration="0.5">vm therapies</h3>
+            <div class="logo flex items-center max-h-[3vw] min-w-[13.2vw]">
+                <a href="index.html" class="logo-text text-md lg:text-[1.8vw] font-bold text-white" data-animate
+                    data-animate-delay="0.5" data-animate-duration="0.5">vm therapies</a>
+                <a href="index.html" class="logo-svg-link h-8 w-8 lg:h-[5vw] lg:w-[5vw]" aria-label="vm therapies">
+                    <svg class="header-logo-svg h-full w-auto" viewBox="0 0 75 119" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path class="logo-path"
+                            d="M10.9228 118.091C4.88918 118.091 0 113.178 0 107.12V11.0457C0 4.94448 4.92298 0 10.9976 0H12.666C14.5685 0 15.8699 1.59562 16.8526 3.53316C17.6638 5.13606 18.1757 6.87475 18.4244 8.65467C20.5176 23.5415 21.4593 38.8163 21.4424 58.2717C21.4255 78.3891 21.2347 95.7009 18.9507 111.111C18.9507 111.432 18.0477 115.016 13.7307 117.392C12.8736 117.865 11.9006 118.086 10.9228 118.086V118.091Z"
+                            fill="currentColor" />
+                        <path class="logo-path"
+                            d="M35.2787 118.091H33.6803C30.8265 118.091 28.5111 115.767 28.5111 112.899C26.4757 96.7994 25.0802 78.4279 25.1212 58.1796C25.1599 38.6271 26.5313 20.8449 28.5111 5.19183C28.5111 4.84506 28.5449 3.00694 30.0249 1.52045C30.9593 0.581989 32.2534 0 33.6803 0H35.2787C38.1325 0 40.4479 2.32311 40.4479 5.19183C42.039 21.359 43.0675 39.1606 43.0893 58.376C43.1134 78.1103 42.0728 96.3653 40.4479 112.899C40.4479 113.245 39.3783 117.809 35.2787 118.091Z"
+                            fill="currentColor" />
+                        <path class="logo-path"
+                            d="M53.0656 105.958C50.8178 105.958 48.9949 104.128 48.9949 101.87C47.8311 88.911 47.0971 74.7517 47.0947 59.5497C47.0923 44.2773 47.8263 30.0574 48.9949 17.0475C48.9949 16.7759 49.0214 15.3257 50.1876 14.1569C50.924 13.4173 51.9429 12.959 53.0656 12.959C55.3134 12.959 57.1363 14.7898 57.1363 17.0475C58.3386 30.067 59.0992 44.3428 59.0919 59.7024C59.0847 74.8754 58.3266 88.9862 57.1363 101.87C57.1363 102.142 56.1705 105.738 53.0656 105.958Z"
+                            fill="currentColor" />
+                        <path class="logo-path"
+                            d="M65.6837 91.957C64.9473 91.957 64.3485 90.7251 64.3485 89.2047C63.967 80.4797 63.7256 70.9448 63.7256 60.7066C63.7256 50.4224 63.9646 40.8462 64.3485 32.0873C64.3485 31.903 64.3582 30.9281 64.7396 30.14C64.9811 29.6429 65.3143 29.3325 65.6837 29.3325C66.4201 29.3325 67.0188 30.5644 67.0188 32.0848C67.4124 40.8511 67.6635 50.4636 67.6611 60.8084C67.6587 71.0248 67.41 80.5282 67.0188 89.2023C67.0188 89.3866 66.7025 91.8067 65.6837 91.9546V91.957Z"
+                            fill="currentColor" />
+                        <path class="logo-path"
+                            d="M73.6157 76.0781C73.2028 76.0781 72.8696 75.3894 72.8696 74.5407C72.6572 69.6665 72.522 64.3389 72.522 58.6209C72.522 52.8761 72.6572 47.5267 72.8696 42.6331C72.8696 42.5313 72.8745 41.9857 73.0869 41.5467C73.2222 41.2679 73.4081 41.0957 73.6133 41.0957C74.0261 41.0957 74.3593 41.7844 74.3593 42.6331C74.5791 47.5315 74.7191 52.9004 74.7167 58.6791C74.7167 64.3874 74.5766 69.6956 74.3593 74.5407C74.3593 74.6425 74.1831 75.9957 73.6133 76.0781H73.6157Z"
+                            fill="currentColor" />
+                    </svg>
+                </a>
             </div>
 
             <nav class="hidden lg:block bg-white/60 rounded-full overflow-hidden" aria-label="Main">
                 <ul class="nav-links flex items-center">
-                    <li class="overflow-hidden px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
-                        <a href="hands.html" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate data-animate-delay="0.8" data-animate-duration="0.5">hands</a>
+                    <li class="overflow-hidden active px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
+                        <a href="hands.html" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">hands</a>
                     </li>
                     <li class="nav-sep" aria-hidden="true"></li>
                     <li class="overflow-hidden px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
-                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate data-animate-delay="0.8" data-animate-duration="0.5">heart</a>
+                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">heart</a>
                     </li>
                     <li class="nav-sep" aria-hidden="true"></li>
                     <li class="overflow-hidden px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
-                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate data-animate-delay="0.8" data-animate-duration="0.5">flow</a>
+                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">flow</a>
                     </li>
                     <li class="nav-sep" aria-hidden="true"></li>
                     <li class="overflow-hidden px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
-                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate data-animate-delay="0.8" data-animate-duration="0.5">questions</a>
+                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">questions</a>
                     </li>
                     <li class="nav-sep" aria-hidden="true"></li>
                     <li class="overflow-hidden px-8 py-3 lg:px-[1.9vw] lg:py-[0.7vw]">
-                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate data-animate-delay="0.8" data-animate-duration="0.5">contact</a>
+                        <a href="#" class="text-[13px] lg:text-[1.1vw] text-[var(--light-black)]" data-animate
+                            data-animate-delay="0.8" data-animate-duration="0.5">contact</a>
                     </li>
                 </ul>
             </nav>
 
             <div class="flex items-center gap-2 sm:gap-3">
-                <a href="#" data-animate data-animate-delay="1" data-animate-duration="0.5" class="btn hidden sm:flex items-center gap-2 lg:gap-[0.5vw] border-2 p-1 lg:px-[1vw] lg:py-[0.6vw] border-[#253528] rounded-full">
+                <a href="#" data-animate data-animate-delay="1" data-animate-duration="0.5"
+                    class="btn hidden backdrop-blur-sm sm:flex items-center gap-2 lg:gap-[0.5vw] border-2 p-1 lg:px-[1vw] lg:py-[0.6vw] border-[#253528] rounded-full">
                     <span class="text-[var(--main-color)] ps-3 lg:ps-[0.5vw] text-md lg:text-[1vw]">book now</span>
-                    <span class="arrow-icon bg-[#253528] rounded-full lg:h-[1.667vw] lg:w-[1.667vw] h-6 w-6 flex items-center justify-center">
-                        <img src="images/arrow.svg" class="lg:w-[0.833vw] lg:h-[0.833vw] w-3 h-3" alt="" aria-hidden="true">
+                    <span
+                        class="arrow-icon bg-[#253528] rounded-full lg:h-[1.667vw] lg:w-[1.667vw] h-6 w-6 flex items-center justify-center">
+                        <img src="images/arrow.svg" class="lg:w-[0.833vw] lg:h-[0.833vw] w-3 h-3" alt=""
+                            aria-hidden="true">
                     </span>
                 </a>
-                <button id="nav-toggle" type="button" class="lg:hidden p-2 rounded-full border-2 border-white/80 text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/50 transition-colors" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
-                    <svg id="nav-icon-open" class="w-6 h-6 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+
+                <button id="nav-toggle" type="button"
+                    class="lg:hidden p-2 rounded-full border-2 border-white/80 text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/50 transition-colors"
+                    aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+                    <svg id="nav-icon-open" class="w-6 h-6 shrink-0" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
-                    <svg id="nav-icon-close" class="w-6 h-6 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" style="display: none;">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    <svg id="nav-icon-close" class="w-6 h-6 shrink-0" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24" aria-hidden="true" style="display: none;">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M6 18L18 6M6 6l12 12" />
                     </svg>
                 </button>
             </div>
@@ -68,22 +104,37 @@
         <div id="mobile-nav" class="mobile-nav lg:hidden fixed inset-0 z-40 pointer-events-none" aria-hidden="true">
             <div id="mobile-nav-circle" class="mobile-nav__circle" aria-hidden="true"></div>
             <div class="mobile-nav__content">
-                <button id="mobile-nav-close" type="button" class="mobile-nav-close fixed top-4 right-4 z-50 p-2 rounded-full border-2 border-white/80 text-white hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/50 transition-colors" aria-label="Close menu">
+                <button id="mobile-nav-close" type="button"
+                    class="mobile-nav-close fixed top-4 right-4 z-50 p-2 rounded-full border-2 border-white/80 text-white hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/50 transition-colors"
+                    aria-label="Close menu">
                     <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M6 18L18 6M6 6l12 12" />
                     </svg>
                 </button>
                 <nav class="wrapper pt-6 pb-8" aria-label="Mobile">
                     <ul class="flex flex-col gap-1">
-                        <li><a href="#" class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">hands</a></li>
-                        <li><a href="#" class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">heart</a></li>
-                        <li><a href="#" class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">flow</a></li>
-                        <li><a href="#" class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">questions</a></li>
-                        <li><a href="#" class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">contact</a></li>
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">hands</a>
+                        </li>
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">heart</a>
+                        </li>
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">flow</a>
+                        </li>
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">questions</a>
+                        </li>
+                        <li><a href="#"
+                                class="block py-3 text-white text-lg font-medium hover:text-[var(--main-color)] transition-colors">contact</a>
+                        </li>
                     </ul>
-                    <a href="#" class="btn mt-6 flex items-center gap-2 w-fit border-2 p-3 border-[var(--main-color)] rounded-full">
+                    <a href="#"
+                        class="btn mt-6 flex items-center gap-2 w-fit border-2 p-3 border-[var(--main-color)] rounded-full">
                         <span class="text-[var(--main-color)] font-bold">book now</span>
-                        <span class="arrow-icon bg-[var(--main-color)] rounded-full h-8 w-8 flex items-center justify-center">
+                        <span
+                            class="arrow-icon bg-[var(--light-black)] rounded-full h-8 w-8 flex items-center justify-center">
                             <img src="images/arrow.svg" class="w-4 h-4" alt="" aria-hidden="true">
                         </span>
                     </a>
@@ -186,42 +237,38 @@
 
             <!-- cards -->
             <div class="reveal-cards grid grid-cols-2 lg:grid-cols-5 gap-4">
-                <div
-                    data-animate data-animate-delay="0.5" data-animate-duration="1" data-animate-direction="down"
+                <div data-animate data-animate-delay="0.5" data-animate-duration="1" data-animate-direction="down"
                     class="reveal-card bg-[url(/images/strength.png)] h-70 lg:h-[28vw] w-full bg-cover bg-center flex items-center justify-center rounded-4xl">
                     <span class="text-[var(--main-color)] text-md lg:text-[1.563vw] font-bold">strengthen</span>
                 </div>
 
                 <!-- this card is for obile screen -->
-                <div
-                    data-animate data-animate-delay="0.6" data-animate-duration="1" 
+                <div data-animate data-animate-delay="0.6" data-animate-duration="1"
                     class="reveal-card lg:hidden bg-[url(/images/strength.png)] h-70 lg:h-[28vw] w-full bg-cover bg-center flex items-center justify-center rounded-4xl">
                     <span class="text-[var(--main-color)] text-md lg:text-[1.563vw] font-bold">align</span>
                 </div>
 
                 <div class="reveal-card col-span-3 relative">
-                    <div
-                        data-animate data-animate-delay="0.7" data-animate-duration="1" data-animate-direction="down"
+                    <div data-animate data-animate-delay="0.7" data-animate-duration="1" data-animate-direction="down"
                         class="bg-[url(/images/nurture.png)] h-48 w-39 lg:h-[18.8vw] lg:w-[24.7vw] absolute top-0 left-0 bg-top bg-cover flex items-center justify-center lg:rounded-[3.5vw] rounded-4xl">
                         <span class="text-[var(--main-color)] text-md lg:text-[1.563vw] font-bold">nurture</span>
                     </div>
 
-                    <div
-                        data-animate data-animate-delay="0.7" data-animate-duration="1" data-animate-direction="up"
+                    <div data-animate data-animate-delay="0.7" data-animate-duration="1" data-animate-direction="up"
                         class="bg-[url(/images/release.png)] h-80 lg:h-[28vw] w-full bg-top bg-cover flex items-start pt-[7vw] pe-[7vw] justify-end rounded-4xl">
                         <span class="text-[var(--main-color)] text-md lg:text-[1.563vw] font-bold">release</span>
                     </div>
                 </div>
 
                 <!-- this card is for desktop screen -->
-                <div
-                    data-animate data-animate-delay="0.9" data-animate-duration="1" data-animate-direction="down"
+                <div data-animate data-animate-delay="0.9" data-animate-duration="1" data-animate-direction="down"
                     class="reveal-card hidden lg:flex bg-[url(/images/strength.png)] h-100 lg:h-[28vw] w-full bg-cover bg-center items-center justify-center rounded-4xl">
                     <span class="text-[var(--main-color)] text-md lg:text-[1.563vw] font-bold">align</span>
                 </div>
             </div>
 
-            <div class="flex justify-center mt-15 lg:mt-[3.5vw]" data-animate data-animate-delay="1.2" data-animate-duration="1">
+            <div class="flex justify-center mt-15 lg:mt-[3.5vw]" data-animate data-animate-delay="1.2"
+                data-animate-duration="1">
                 <a href="#"
                     class="btn flex items-center gap-2 lg:gap-[0.5vw] border-2 p-1 lg:px-[1vw] lg:py-[0.6vw] border-[var(--main-color)] rounded-full">
                     <span class="text-[var(--main-color)] ps-3 lg:ps-[0.5vw] text-md lg:text-[1vw]">see all
@@ -304,7 +351,8 @@
             </div>
 
             <div class="lg:w-1/2">
-                <img src="images/team-right.png" data-animate data-animate-delay="0.3" data-animate-duration="1" data-animate-direction="left" class="w-full lg:ms-[7vw]" alt="">
+                <img src="images/team-right.png" data-animate data-animate-delay="0.3" data-animate-duration="1"
+                    data-animate-direction="left" class="w-full lg:ms-[7vw]" alt="">
             </div>
         </div>
     </section>
@@ -313,30 +361,30 @@
     <!-- ======================= Stats Bar Section ======================= -->
     <section class="stats-bar-section bg-white py-[3vw]">
         <div class="wrapper">
-            <div
-                class="reveal-group stats-bar flex flex-col lg:flex-row gap-4 lg:gap-0 rounded-4xl! lg:rounded-[2vw]! p-9! lg:p-[2.5vw]!" data-animate data-animate-duration="1" data-animate-direction="up">
-                <div class="reveal-item stats-bar__item" >
+            <div class="reveal-group stats-bar flex flex-col lg:flex-row gap-4 lg:gap-0 rounded-4xl! lg:rounded-[2vw]! p-9! lg:p-[2.5vw]!"
+                data-animate data-animate-duration="1" data-animate-direction="up">
+                <div class="reveal-item stats-bar__item">
                     <span class="stats-bar__number text-5xl lg:text-[4.6vw]">+7</span>
                     <span class="stats-bar__label text-sm lg:text-[1vw]">years of experience</span>
                 </div>
 
                 <div class="stats-bar__sep" aria-hidden="true"></div>
 
-                <div class="reveal-item stats-bar__item" >
+                <div class="reveal-item stats-bar__item">
                     <span class="stats-bar__number text-5xl lg:text-[4.6vw]">12</span>
                     <span class="stats-bar__label text-sm lg:text-[1vw]">years of experience</span>
                 </div>
 
                 <div class="stats-bar__sep" aria-hidden="true"></div>
 
-                <div class="reveal-item stats-bar__item" >
+                <div class="reveal-item stats-bar__item">
                     <span class="stats-bar__number text-5xl lg:text-[4.6vw]">+7</span>
                     <span class="stats-bar__label text-sm lg:text-[1vw]">years of experience</span>
                 </div>
 
                 <div class="stats-bar__sep" aria-hidden="true"></div>
 
-                <div class="reveal-item stats-bar__item" >
+                <div class="reveal-item stats-bar__item">
                     <span class="stats-bar__number text-5xl lg:text-[4.6vw]">12</span>
                     <span class="stats-bar__label text-sm lg:text-[1vw]">years of experience</span>
                 </div>
@@ -349,14 +397,17 @@
     <section class="py-[3vw]">
         <div class="wrapper">
             <div class="flex items-center justify-center gap-[1.5vw] mb-[3vw]">
-                <span class="h-[0.156vw] flex-1 bg-[#335E5B]" data-animate data-animate-duration="1" data-animate-direction="left"></span>
+                <span class="h-[0.156vw] flex-1 bg-[#335E5B]" data-animate data-animate-duration="1"
+                    data-animate-direction="left"></span>
                 <div class="reveal-scroll-wrap bg-white">
                     <h1 class="reveal-scroll font-bold text-2xl lg:text-[2.1vw]">your reviews</h1>
                 </div>
-                <span class="h-[0.156vw] flex-1 bg-[#335E5B]" data-animate data-animate-duration="1" data-animate-direction="right"></span>
+                <span class="h-[0.156vw] flex-1 bg-[#335E5B]" data-animate data-animate-duration="1"
+                    data-animate-direction="right"></span>
             </div>
 
-            <img src="images/review.png" class="w-full pointer-events-none" alt="" data-animate data-animate-duration="1">
+            <img src="images/review.png" class="w-full pointer-events-none" alt="" data-animate
+                data-animate-duration="1">
         </div>
     </section>
 
